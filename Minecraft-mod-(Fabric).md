@@ -1,5 +1,3 @@
-# Hive365 Minecraft Mod Wiki (Fabric)
-
 ## Installing
 TODO
 
