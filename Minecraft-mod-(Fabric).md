@@ -24,6 +24,7 @@ The radio player overrides the default Minecraft music when it isn't muted so to
 - **Anonymous session ID** - If enabled instead of associating interactions with your in game name it will choose a random one
 - **Album Art** - Whether the mod should retrieve and display album art
 - **Radio Hud** - Whether the radio hud should be displayed or not, if disabled new songs will instead show up briefly in the action bar. Commands are still available within game to use, to view them all type `/hive365`. To list information on a song use `/hive365 info`.
+- **Commands** - Enable or disable commands. In general we recommend you don't touch this since there isn't a large benefit to disabling commands but if an in-game command conflicts with one from this mod such as `/reconnect` you can disable commands to fix this issue
 
 ## Help, something went wrong
 If the stream drops or you get some weird issues playing audio you can press the `reconnect radio player` button. We have tried to make the mod as stable and reliable as possible but we know even in a best case scenario it is possible for it to drop out.  
