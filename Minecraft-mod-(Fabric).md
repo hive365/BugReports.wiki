@@ -18,7 +18,7 @@ All interactions are sent to the presenters control panel, by default your IGN i
 If you want to chat with the presenters or other community members feel free to jump on our discord as well (link available on the settings page)
 
 ## Volume controls
-The radio player overrides the default Minecraft music when it isn't muted so to change the volume you can simply adjust the music slider as you normally would within game
+The radio player overrides the default Minecraft music so to change the volume you can simply adjust the music slider as you normally would within game
 
 ## Settings page
 - **Anonymous session ID** - If enabled instead of associating interactions with your in game name it will choose a random one
