@@ -6,7 +6,9 @@
 > ### Alternate method (Modded)
 > Download the latest version of the mod from the Hive365 Discord / Curseforge page. Then create a FabricMC Minecraft instance for the correct Minecraft version, launch the game to generate the mods folder and then add the Hive365 mod into the mods folder. Make sure to also include the [FabricAPI](https://www.curseforge.com/minecraft/mc-mods/fabric-api) mod in this same folder.
 
-`NOTE: With this mod installed you will not be able to play on Forge Minecraft servers. Some vanilla servers may reject clients using the fabric loader as well as it's very popular for hacked clients :P`
+**Q&A:**
+* **Can I play on Forge servers with this mod installed** - No
+* **I get kicked from a server with this installed? What happened?** - Some vanilla servers regretfully block users who use Fabric. This is normally for anti-cheat purposes
 
 ## Unlocking interactions & album art
 When you first start by default you will only be able to listen to the radio and view song info. To enable full functionality read through and understand our [terms and conditions](https://hive365.co.uk/terms) and then type `/hive365 accept` if you wish to accept.  
