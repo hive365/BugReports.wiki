@@ -8,7 +8,7 @@
 
 **Q&A:**
 * **Can I play on Forge servers with this mod installed** - No
-* **I get kicked from a server with this installed? What happened?** - Some vanilla servers regretfully block users who use Fabric. This is normally for anti-cheat purposes
+* **I get kicked from a server with this installed? What happened?** - Some vanilla servers regretfully block users who use Fabric. This is normally for anti-cheat purposes. This is very rare though.
 
 ## Unlocking interactions & album art
 When you first start by default you will only be able to listen to the radio and view song info. To enable full functionality read through and understand our [terms and conditions](https://hive365.co.uk/terms) and then type `/hive365 accept` if you wish to accept.  
