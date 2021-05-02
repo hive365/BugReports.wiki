@@ -4,7 +4,7 @@
 > Download the [curseforge app](https://curseforge.overwolf.com/), Navigate to the Minecraft tab in the app. From here, click "Browse Modpacks" and search for "Hive365 Vanilla" then install and launch as you usually would from the Minecraft Launcher.
 
 > ### Alternate method (Modded)
-> Download the latest version of the mod from the Hive365 Discord / Curseforge page. Then create a FabricMC Minecraft instance for the correct Minecraft version, launch the game to generate the mods folder and then add the Hive365 mod into the mods folder. Make sure to also include the [FabricAPI](https://www.curseforge.com/minecraft/mc-mods/fabric-api) mod in this same folder.
+> Download the latest version of the mod from the Hive365 Discord / Curseforge page. If you are already using a Fabric modpack just plonk this mod in the mods folder otherwise create a FabricMC Minecraft instance for the correct Minecraft version, launch the game to generate the mods folder and then add the Hive365 mod into the mods folder. Make sure to also include the [FabricAPI](https://www.curseforge.com/minecraft/mc-mods/fabric-api) mod in this same folder.
 
 **Q&A:**
 * **Can I play on Forge servers with this mod installed** - No
