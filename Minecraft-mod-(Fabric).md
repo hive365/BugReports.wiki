@@ -7,8 +7,7 @@
 > Download the latest version of the mod from the Hive365 Discord / [Curseforge page](https://www.curseforge.com/minecraft/mc-mods/hive365-radio-mod-fabric). If you are already using a Fabric modpack just plonk this mod in the mods folder, otherwise create a [FabricMC](https://fabricmc.net/use/) Minecraft instance for the correct Minecraft version, launch the game to generate the mods folder and then add the Hive365 mod into the mods folder. Make sure to also include the [FabricAPI](https://www.curseforge.com/minecraft/mc-mods/fabric-api) mod in this same folder.
 
 **Q&A:**
-* **Can I play on Forge servers with this mod installed** - No
-* **I get kicked from a server with this installed? What happened?** - Some vanilla servers regretfully block users who use Fabric. This is normally for anti-cheat purposes. This is very rare though.
+* **Can I play on Vanilla / Forge servers with this mod installed** - Yes and no respectively.
 * **Why has the in-game music stopped?** - The Hive365 radio plugin overrides Minecraft's in-game music for obvious reasons.
 
 ## Unlocking interactions & album art
