@@ -11,10 +11,8 @@
 * **Why has the in-game music stopped?** - The Hive365 radio plugin overrides Minecraft's in-game music for obvious reasons.
 
 ## Unlocking interactions & album art
-When you first start by default you will only be able to listen to the radio and view song info. To enable full functionality read through and understand our [terms and conditions](https://hive365.co.uk/terms) and then type `/hive365 accept` if you wish to accept.  
+When you first start by default you will only be able to listen to the radio and view song info. To enable full functionality read through and understand our [terms and conditions](https://hive365.co.uk/terms) and then type `/hive365 accept` if you wish to accept.
   
-If you have set commands to be disabled then check out the `t&c_agreement.properties` file within the Hive365 config folder for your game instance.
-
 ## Interactions
 All interactions are sent to the presenters control panel, by default your IGN is used to link these but you can disable this in the settings page by turning the `Anonymous session ID` on which will give you a unique random name.
 
